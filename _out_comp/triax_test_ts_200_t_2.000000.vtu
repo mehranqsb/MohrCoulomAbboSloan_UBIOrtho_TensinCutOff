@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="1.0" byte_order="LittleEndian" header_type="UInt64" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <FieldData>
+      <DataArray type="Int8" Name="IntegrationPointMetaData" NumberOfTuples="572" format="appended" RangeMin="34"                   RangeMax="125"                  offset="0"                   />
+      <DataArray type="Int8" Name="OGS_VERSION" NumberOfTuples="25" format="appended" RangeMin="45"                   RangeMax="121"                  offset="276"                 />
+      <DataArray type="Float64" Name="epsilon_ip" NumberOfComponents="4" NumberOfTuples="4" format="appended" RangeMin="0.00014415531789"     RangeMax="0.00014415531789"     offset="364"                 />
+      <DataArray type="Float64" Name="free_energy_density_ip" NumberOfTuples="4" format="appended" RangeMin="1e+299"               RangeMax="-1e+299"              offset="504"                 />
+      <DataArray type="Float64" Name="material_state_variable_ElasticStrain_ip" NumberOfComponents="4" NumberOfTuples="4" format="appended" RangeMin="4.9823855291e-05"     RangeMax="4.9823855291e-05"     offset="572"                 />
+      <DataArray type="Float64" Name="material_state_variable_EquivalentPlasticStrainMatrix_ip" NumberOfTuples="4" format="appended" RangeMin="0.00014942199359"     RangeMax="0.00014942199359"     offset="720"                 />
+      <DataArray type="Float64" Name="material_state_variable_EquivalentPlasticStrainWP_ip" NumberOfTuples="4" format="appended" RangeMin="0"                    RangeMax="0"                    offset="796"                 />
+      <DataArray type="Float64" Name="sigma_ip" NumberOfComponents="4" NumberOfTuples="4" format="appended" RangeMin="8811.1393496"         RangeMax="8811.1393496"         offset="856"                 />
+    </FieldData>
+    <Piece NumberOfPoints="4"                    NumberOfCells="1"                   >
+      <PointData>
+        <DataArray type="Float64" Name="ElasticStrain" NumberOfComponents="4" format="appended" RangeMin="4.9823855291e-05"     RangeMax="4.9823855291e-05"     offset="1004"                />
+        <DataArray type="Float64" Name="EquivalentPlasticStrainMatrix" format="appended" RangeMin="0.00014942199359"     RangeMax="0.00014942199359"     offset="1176"                />
+        <DataArray type="Float64" Name="EquivalentPlasticStrainWP" format="appended" RangeMin="0"                    RangeMax="0"                    offset="1252"                />
+        <DataArray type="Float64" Name="MaterialForces" NumberOfComponents="2" format="appended" RangeMin="3.1622776602e+149"    RangeMax="-nan"                 offset="1312"                />
+        <DataArray type="Float64" Name="NodalForces" NumberOfComponents="2" format="appended" RangeMin="4291.3133251"         RangeMax="4291.3133251"         offset="1380"                />
+        <DataArray type="Float64" Name="displacement" NumberOfComponents="2" format="appended" RangeMin="0"                    RangeMax="0.00014415531789"     offset="1488"                />
+        <DataArray type="Float64" Name="epsilon" NumberOfComponents="4" format="appended" RangeMin="0.00014415531789"     RangeMax="0.00014415531789"     offset="1588"                />
+        <DataArray type="Float64" Name="sigma" NumberOfComponents="4" format="appended" RangeMin="8811.1393496"         RangeMax="8811.1393496"         offset="1740"                />
+      </PointData>
+      <CellData>
+        <DataArray type="Int32" Name="MaterialIDs" format="appended" RangeMin="0"                    RangeMax="0"                    offset="1908"                />
+        <DataArray type="Float64" Name="epsilon_avg" NumberOfComponents="4" format="appended" RangeMin="0.00014415531789"     RangeMax="0.00014415531789"     offset="1968"                />
+        <DataArray type="Float64" Name="free_energy_density_avg" format="appended" RangeMin="1e+299"               RangeMax="-1e+299"              offset="2056"                />
+        <DataArray type="Float64" Name="principal_stress_values" NumberOfComponents="3" format="appended" RangeMin="8811.1393496"         RangeMax="8811.1393496"         offset="2120"                />
+        <DataArray type="Float64" Name="principal_stress_vector_1" NumberOfComponents="3" format="appended" RangeMin="1"                    RangeMax="1"                    offset="2208"                />
+        <DataArray type="Float64" Name="principal_stress_vector_2" NumberOfComponents="3" format="appended" RangeMin="1"                    RangeMax="1"                    offset="2272"                />
+        <DataArray type="Float64" Name="principal_stress_vector_3" NumberOfComponents="3" format="appended" RangeMin="1"                    RangeMax="1"                    offset="2336"                />
+        <DataArray type="Float64" Name="sigma_avg" NumberOfComponents="4" format="appended" RangeMin="8811.1393496"         RangeMax="8811.1393496"         offset="2404"                />
+      </CellData>
+      <Points>
+        <DataArray type="Float64" Name="Points" NumberOfComponents="3" format="appended" RangeMin="0"                    RangeMax="1.4142135624"         offset="2504"                />
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="2576"                />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="2648"                />
+        <DataArray type="UInt8" Name="types" format="appended" RangeMin=""                     RangeMax=""                     offset="2708"                />
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+  <AppendedData encoding="base64">
+   _AQAAAAAAAAAAgAAAAAAAADwCAAAAAAAArAAAAAAAAAA=eF61j70KwlAMRt/lzl0Up+6OQsHBQSSkbVoC98/ctFhK3907Kmg7iFu+fHBOMhv2Sr2gcvAQQ06AIjglU17ntzJIS2LKfWE8OjKlSdw7BI4mbwZXk0DooAkuBk9eM+CwFBsIioltLn6CdEIE5En6CVryiXVaA+42gQ6VhNFC0jzBiDnUluBoMSk3ZxXkH2/+qrgPPKLNmOpVdkIVfvzpq8/KS7Wuuy1PMqnVcg==AQAAAAAAAAAAgAAAAAAAABkAAAAAAAAAIQAAAAAAAAA=eF4z0zPVM9M1NDLQTTexTEmySDJO0kvJLCqpBABNdgcOAQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAARgAAAAAAAAA=eF7b91Tw/wdzaXtdZ5nXj8yk9jNAQUbzp8vXm49a78EhH1Ny4b/wn6PW+3DIT1kzo1v71o7duPSvPnXHePPL7bsBt1sykg==AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAEAAAAAAAAAA=eF5jYACBH/UMOGgAUCwF3Q==AQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAATAAAAAAAAAA=eF5rW3jDaaUs5/7js07N+Lnhjd3bGy+f/T+2ZF/V4quubHHXd7ehyd+AyluW+mTL82PKw/QrHs3OVanailM/B487c6fdlt0A9oNOCQ==AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAFgAAAAAAAAA=eF7rYz6pdnSqsn0/lO5D4wMA2MQM8w==AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAACwAAAAAAAAA=eF5jYMAPAAAgAAE=AQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAATgAAAAAAAAA=eF57wMYABB/2p2RrmQQcPnDA8fJuxhVq8w+U/OT10DYrtl3AgirvAJWva/23NehQke0DHPqjec3n7rsVsxeX/uC7JU8VVsXtBQCaHDhqAQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAAXwAAAAAAAAA=eF5rW3jDaaUs5/7js07N+Lnhjd2XGy+f/T+2ZF/UKuMLMYL3drdD5U9B5b9D5YOd/brXbpho3QqVPwaVvwCV3+8VE7+54+7uZqj8Eaj8Oaj8BbsjM1ysZ1kDADi/UEw=AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAGAAAAAAAAAA=eF7rYz6pdnSqsv0EKN0HpXuhNADYzAzyAQAAAAAAAAAAgAAAAAAAACAAAAAAAAAACwAAAAAAAAA=eF5jYMAPAAAgAAE=AQAAAAAAAAAAgAAAAAAAAEAAAAAAAAAAEAAAAAAAAAA=eF5jYACBH/UMZNIAW+cLuQ==AQAAAAAAAAAAgAAAAAAAAEAAAAAAAAAALwAAAAAAAAA=eF5be+oXPwPDA/snR7VMAg5vcPgF4e+H8ZcaPHz5//99mPwBHggfJn8AAGV2JJE=AQAAAAAAAAAAgAAAAAAAAEAAAAAAAAAAKQAAAAAAAAA=eF5jYEAF+54K/v9gLm2PEFl122zeTWtdZ5nXj8yk9u+FysP4AKenEqU=AQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAATwAAAAAAAAA=eF7b91Tw/wdzaXsdZ5nXj8yk9jNAwTdvppeSjy5YH4LK66PJTzgtllXGenL3Hqi8Hpr8lRLeICuvi9Y7ofLaaPLPKxlmmJqe2A0A6Sctlg==AQAAAAAAAAAAgAAAAAAAAIAAAAAAAAAAWwAAAAAAAAA=eF7bws4ABB/2J2drmQQcPnDA6fJuxhVq8w/8bPAzXcdTa7sFKp8KlXeByvPMO1CWsqNg7xlmiHwKVN4OKu+YUNjK7lJje5oZ1XxbqPzbfXPVuBsL9wIAhtA3HA==AQAAAAAAAAAAgAAAAAAAAAQAAAAAAAAADAAAAAAAAAA=eF5jYGBgAAAABAABAQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAIQAAAAAAAAA=eF5Trxb8/8Fc2l7XWeb1IzOp/QxwsGEyv2jNbgCo/gk6AQAAAAAAAAAAgAAAAAAAAAgAAAAAAAAADQAAAAAAAAA=eF5jYACBH/UAAncBeA==AQAAAAAAAAAAgAAAAAAAABgAAAAAAAAAIQAAAAAAAAA=eF57clTLJODwgQMWvXsYV6jNP9CwsZSJgeHDfgCY0guhAQAAAAAAAAAAgAAAAAAAABgAAAAAAAAADwAAAAAAAAA=eF5jYEAGH+xhLAALrwEwAQAAAAAAAAAAgAAAAAAAABgAAAAAAAAADgAAAAAAAAA=eF5jYMAGPtgDAAI3ATA=AQAAAAAAAAAAgAAAAAAAABgAAAAAAAAAEAAAAAAAAAA=eF5jYACBD/YMaAAAFScBMA==AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAKQAAAAAAAAA=eF5r2FjKxMDwYf+To1omAYcPHLDo3cO4Qm3+AQaGhqcy2sy2APGvDY0=AQAAAAAAAAAAgAAAAAAAAGAAAAAAAAAAFQAAAAAAAAA=eF5jYMAHPtjjlcaQh/ER4gCW5AS9AQAAAAAAAAAAgAAAAAAAACAAAAAAAAAAEwAAAAAAAAA=eF5jYIAARijNDKWZoDQAAHgABw==AQAAAAAAAAAAgAAAAAAAAAgAAAAAAAAACwAAAAAAAAA=eF5jYYAAAAAoAAU=AQAAAAAAAAAAgAAAAAAAAAEAAAAAAAAACQAAAAAAAAA=eF7jBAAACgAK
+  </AppendedData>
+</VTKFile>
